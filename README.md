@@ -12,8 +12,8 @@
 
 ## 🚀 About Me
 
-- 👨‍💻 Currently working with **Flutter**, **React Native**, and **Next.js**
-- 🔍 Exploring **Mobile App Optimization**, **Smooth Animations**, and **Scalable Frontend Architectures**
+- 👨‍💻 Currently working with **Laravel**, **Flutter**, **React Native**, and **Next.js**
+- 🔍 Exploring **Fullstack Development**, **Mobile App Optimization**, **Smooth Animations**, and **Scalable Frontend Architectures**
 - 🎯 Passionate about building intuitive UI, solving UX problems, and writing maintainable code
 - 🤝 Strong believer in teamwork, agile mindset, and continuous improvement
 - 📫 Reach me at: **rianrrsaputra.business@gmail.com**
@@ -23,7 +23,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=dart,flutter,html,css,js,ts,react,nextjs,nodejs,express,tailwind,postgresql" />
+  <img src="https://skillicons.dev/icons?i=laravel,dart,flutter,html,css,js,ts,react,nextjs,nodejs,express,tailwind,postgresql" />
 </p>
 
 ---
